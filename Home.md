@@ -65,3 +65,7 @@
  - [Detailed usage and development guide](https://github.com/gauravkeshre/catalogexpert/blob/HEAD/README.md)
  - [Changelog](https://github.com/gauravkeshre/catalogexpert/blob/HEAD/CHANGELOG.md)
  - [Report an issue](https://github.com/gauravkeshre/catalogexpert/issues)
+
+## CATEX documentation
+
+[Browse the CATEX knowledge base](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX) for product requirements, architecture decisions, design screenshots, development audits, deployment, and research. Use the sidebar to navigate by topic.
