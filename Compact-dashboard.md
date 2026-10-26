@@ -18,10 +18,10 @@ The 23 October source notes report different tile-section measurements: 340 vs. 
 
 ## Evidence
 
-`src/App.jsx`, `PresetQueries.jsx`; `tests/dashboard.spec.js`. See [Configurable query tiles](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-04-query-tiles) and [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance).
+`src/App.jsx`, `PresetQueries.jsx`; `tests/dashboard.spec.js`. See [Configurable query tiles](https://github.com/gauravkeshre/catalogexpert/wiki/Configurable-query-tiles) and [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage).
 
 ## Related
 
-- [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-03-query-editor)
-- [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-experience)
-- [Local catalog cache](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-05-local-catalog-cache)
+- [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/Query-editor)
+- [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/Experience-and-visual-direction)
+- [Local catalog cache](https://github.com/gauravkeshre/catalogexpert/wiki/Local-catalog-cache)

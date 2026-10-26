@@ -18,10 +18,10 @@ The original reference was [Lukaze/CatalogExpert](https://github.com/Lukaze/cata
 
 ## Related
 
-- [Architecture and invariants](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-decisions-architecture)
-- [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-experience)
-- [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-capabilities)
-- [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-status)
-- [Design artifacts](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-artifacts)
-- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-specification)
-- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance)
+- [Architecture and invariants](https://github.com/gauravkeshre/catalogexpert/wiki/Architecture-and-invariants)
+- [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/Experience-and-visual-direction)
+- [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/Capability-baseline)
+- [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/Current-implementation-audit)
+- [Design artifacts](https://github.com/gauravkeshre/catalogexpert/wiki/Design-artifacts)
+- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/Product-specification)
+- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage)

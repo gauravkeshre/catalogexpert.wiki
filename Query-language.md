@@ -1,6 +1,6 @@
 # Query language
 
-> Target rules are stricter than the current two-valued evaluator; see [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-03-query-editor).
+> Target rules are stricter than the current two-valued evaluator; see [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/Query-editor).
 
 ## Fields and operators
 
@@ -16,8 +16,8 @@ Save the rule tree, name, source constraints, and format version—not result sn
 
 ## Related
 
-- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-specification)
-- [User stories](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-user-stories)
-- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance)
-- [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-03-query-editor)
-- [Prompt-to-query proposal](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-09-prompt-search)
+- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/Product-specification)
+- [User stories](https://github.com/gauravkeshre/catalogexpert/wiki/User-stories)
+- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage)
+- [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/Query-editor)
+- [Prompt-to-query proposal](https://github.com/gauravkeshre/catalogexpert/wiki/Prompt-to-query-proposal)

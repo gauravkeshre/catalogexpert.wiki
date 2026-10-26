@@ -16,11 +16,11 @@ Start with explicit refresh. Record source, audience, time, content identity, re
 
 ## Errors and evidence limits
 
-Never turn network, quota, disk, parse, or transaction errors into empty success. Do not acknowledge a save before it commits. Explain browser eviction and offer export recovery. Request completion does not prove inventory completeness. Storage permissions do not imply encryption. See [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance) and [Local catalog cache](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-05-local-catalog-cache).
+Never turn network, quota, disk, parse, or transaction errors into empty success. Do not acknowledge a save before it commits. Explain browser eviction and offer export recovery. Request completion does not prove inventory completeness. Storage permissions do not imply encryption. See [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage) and [Local catalog cache](https://github.com/gauravkeshre/catalogexpert/wiki/Local-catalog-cache).
 
 ## Related
 
-- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-specification)
-- [Sources and entitlements](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-sources-and-entitlements)
-- [Coverage and variants](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-coverage-and-variants)
-- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-open-questions)
+- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/Product-specification)
+- [Sources and entitlements](https://github.com/gauravkeshre/catalogexpert/wiki/Sources-and-entitlements)
+- [Coverage and variants](https://github.com/gauravkeshre/catalogexpert/wiki/Coverage-and-variants)
+- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/Risks-and-open-questions)

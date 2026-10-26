@@ -10,9 +10,9 @@ Tokenize quoted text, parentheses, connectors, and known phrases; parse a bounde
 
 Preserve existing preset, ring, missing-field, and same-variant semantics. Do not infer app popularity, security, or suitability from unrelated properties. Test accepted phrases against expected query trees and result sets; reject ambiguous, unsupported, and partially understood input.
 
-This is a future design proposal, not an approved feature. Preserve normal query semantics and keep conversion client-side. See [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-03-query-editor) and [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance).
+This is a future design proposal, not an approved feature. Preserve normal query semantics and keep conversion client-side. See [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/Query-editor) and [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage).
 
 ## Related
 
-- [Roadmap](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-roadmap)
-- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-open-questions)
+- [Roadmap](https://github.com/gauravkeshre/catalogexpert/wiki/Roadmap)
+- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/Risks-and-open-questions)

@@ -1,6 +1,6 @@
 # Interaction requirements
 
-> These target flows are not all implemented; current UI is documented in [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-experience).
+> These target flows are not all implemented; current UI is documented in [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/Experience-and-visual-direction).
 
 ## Navigation and library
 
@@ -16,11 +16,11 @@ Distinguish empty data, no matches, offline, collection, expired credentials, pa
 
 ## Accessibility
 
-All actions support keyboard and visible focus. Dialogs manage and restore focus. State must not rely on color alone. Narrow windows retain actions. See [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance).
+All actions support keyboard and visible focus. Dialogs manage and restore focus. State must not rely on color alone. Narrow windows retain actions. See [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage).
 
 ## Related
 
-- [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-experience)
-- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-specification)
-- [User stories](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-user-stories)
-- [Data lifecycle](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-data-lifecycle)
+- [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/Experience-and-visual-direction)
+- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/Product-specification)
+- [User stories](https://github.com/gauravkeshre/catalogexpert/wiki/User-stories)
+- [Data lifecycle](https://github.com/gauravkeshre/catalogexpert/wiki/Data-lifecycle)

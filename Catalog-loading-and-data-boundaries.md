@@ -16,7 +16,7 @@ Successful URLs and audience associations are retained. Failed sources generate 
 
 ## Related
 
-- [Sources and entitlements](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-sources-and-entitlements)
-- [Coverage and variants](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-coverage-and-variants)
-- [Local catalog cache](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-05-local-catalog-cache)
-- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-open-questions)
+- [Sources and entitlements](https://github.com/gauravkeshre/catalogexpert/wiki/Sources-and-entitlements)
+- [Coverage and variants](https://github.com/gauravkeshre/catalogexpert/wiki/Coverage-and-variants)
+- [Local catalog cache](https://github.com/gauravkeshre/catalogexpert/wiki/Local-catalog-cache)
+- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/Risks-and-open-questions)

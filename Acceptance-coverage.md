@@ -28,12 +28,12 @@
 
 ### Verification basis
 
-Audit notes describe the corresponding implementation in [Interface foundation](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-01-interface-overhaul) through [Catalog loading and data boundaries](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-10-catalog-loading). The recorded checks are `npm run lint`, `npm test` (142 passing), and `npm run build`; tests use synthetic fixtures and do not prove live-feed availability. See [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-status).
+Audit notes describe the corresponding implementation in [Interface foundation](https://github.com/gauravkeshre/catalogexpert/wiki/Interface-foundation) through [Catalog loading and data boundaries](https://github.com/gauravkeshre/catalogexpert/wiki/Catalog-loading-and-data-boundaries). The recorded checks are `npm run lint`, `npm test` (142 passing), and `npm run build`; tests use synthetic fixtures and do not prove live-feed availability. See [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/Current-implementation-audit).
 
 ## Related
 
-- [User stories](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-user-stories)
-- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-specification)
-- [Roadmap](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-roadmap)
-- [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-capabilities)
-- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-open-questions)
+- [User stories](https://github.com/gauravkeshre/catalogexpert/wiki/User-stories)
+- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/Product-specification)
+- [Roadmap](https://github.com/gauravkeshre/catalogexpert/wiki/Roadmap)
+- [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/Capability-baseline)
+- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/Risks-and-open-questions)

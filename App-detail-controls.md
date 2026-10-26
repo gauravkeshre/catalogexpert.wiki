@@ -18,6 +18,6 @@ Muting does not affect library results, search, query evaluation, or exports; it
 
 ## Related
 
-- [Definition groups](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-06-definition-groups)
-- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance)
-- [Interface foundation](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-01-interface-overhaul)
+- [Definition groups](https://github.com/gauravkeshre/catalogexpert/wiki/Definition-groups)
+- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage)
+- [Interface foundation](https://github.com/gauravkeshre/catalogexpert/wiki/Interface-foundation)

@@ -1,48 +1,49 @@
 [Home](https://github.com/gauravkeshre/catalogexpert/wiki)
-[CATEX documentation](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX)
+
+[Documentation](https://github.com/gauravkeshre/catalogexpert/wiki/Wiki)
 
 ### Product
 
-- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance)
-- [Data lifecycle](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-data-lifecycle)
-- [Query language](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-query-language)
-- [Roadmap](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-roadmap)
-- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-specification)
-- [User stories](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-user-stories)
+- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage)
+- [Data lifecycle](https://github.com/gauravkeshre/catalogexpert/wiki/Data-lifecycle)
+- [Query language](https://github.com/gauravkeshre/catalogexpert/wiki/Query-language)
+- [Roadmap](https://github.com/gauravkeshre/catalogexpert/wiki/Roadmap)
+- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/Product-specification)
+- [User stories](https://github.com/gauravkeshre/catalogexpert/wiki/User-stories)
 
 ### Architecture
 
-- [Architecture and invariants](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-decisions-architecture)
+- [Architecture and invariants](https://github.com/gauravkeshre/catalogexpert/wiki/Architecture-and-invariants)
 
 ### Design
 
-- [Design artifacts](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-artifacts)
-- [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-experience)
-- [Interaction requirements](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-interactions)
+- [Design artifacts](https://github.com/gauravkeshre/catalogexpert/wiki/Design-artifacts)
+- [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/Experience-and-visual-direction)
+- [Interaction requirements](https://github.com/gauravkeshre/catalogexpert/wiki/Interaction-requirements)
 
 ### Development
 
-- [Interface foundation](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-01-interface-overhaul)
-- [Compact dashboard](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-02-compact-dashboard)
-- [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-03-query-editor)
-- [Configurable query tiles](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-04-query-tiles)
-- [Local catalog cache](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-05-local-catalog-cache)
-- [Definition groups](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-06-definition-groups)
-- [App detail controls](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-07-app-detail-controls)
-- [macOS launcher audit](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-08-macos-launcher)
-- [Prompt-to-query proposal](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-09-prompt-search)
-- [Catalog loading and data boundaries](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-10-catalog-loading)
-- [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-capabilities)
-- [Code locations](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-code)
-- [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-status)
+- [Interface foundation](https://github.com/gauravkeshre/catalogexpert/wiki/Interface-foundation)
+- [Compact dashboard](https://github.com/gauravkeshre/catalogexpert/wiki/Compact-dashboard)
+- [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/Query-editor)
+- [Configurable query tiles](https://github.com/gauravkeshre/catalogexpert/wiki/Configurable-query-tiles)
+- [Local catalog cache](https://github.com/gauravkeshre/catalogexpert/wiki/Local-catalog-cache)
+- [Definition groups](https://github.com/gauravkeshre/catalogexpert/wiki/Definition-groups)
+- [App detail controls](https://github.com/gauravkeshre/catalogexpert/wiki/App-detail-controls)
+- [macOS launcher audit](https://github.com/gauravkeshre/catalogexpert/wiki/macOS-launcher-audit)
+- [Prompt-to-query proposal](https://github.com/gauravkeshre/catalogexpert/wiki/Prompt-to-query-proposal)
+- [Catalog loading and data boundaries](https://github.com/gauravkeshre/catalogexpert/wiki/Catalog-loading-and-data-boundaries)
+- [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/Capability-baseline)
+- [Code locations](https://github.com/gauravkeshre/catalogexpert/wiki/Code-locations)
+- [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/Current-implementation-audit)
 
 ### Deployment
 
-- [macOS launcher](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-deployment-mac-launcher)
+- [macOS launcher](https://github.com/gauravkeshre/catalogexpert/wiki/macOS-launcher)
 
 ### Research
 
-- [Coverage and variants](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-coverage-and-variants)
-- [History and inspiration](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-history)
-- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-open-questions)
-- [Sources and entitlements](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-sources-and-entitlements)
+- [Coverage and variants](https://github.com/gauravkeshre/catalogexpert/wiki/Coverage-and-variants)
+- [History and inspiration](https://github.com/gauravkeshre/catalogexpert/wiki/History-and-inspiration)
+- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/Risks-and-open-questions)
+- [Sources and entitlements](https://github.com/gauravkeshre/catalogexpert/wiki/Sources-and-entitlements)

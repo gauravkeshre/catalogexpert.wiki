@@ -20,4 +20,4 @@
 | US14 | Check a manifest before collection | Not implemented |
 | US15 | Keep accounts and datasets isolated | Not implemented: no account/dataset library model |
 
-Detailed criteria are tracked in [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance). Product scope is in [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-specification); tested boundaries are summarized in [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-capabilities).
+Detailed criteria are tracked in [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage). Product scope is in [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/Product-specification); tested boundaries are summarized in [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/Capability-baseline).

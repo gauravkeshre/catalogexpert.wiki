@@ -14,10 +14,10 @@ No sign-in, account identity menu, Collections, Compare, Manifest Checker, or de
 
 ## Evidence
 
-`src/App.jsx`; preset/theme and navigation tests in `tests/dashboard.spec.js`, `tests/advanced.spec.js`. See [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-experience).
+`src/App.jsx`; preset/theme and navigation tests in `tests/dashboard.spec.js`, `tests/advanced.spec.js`. See [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/Experience-and-visual-direction).
 
 ## Related
 
-- [Compact dashboard](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-02-compact-dashboard)
-- [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-capabilities)
-- [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-status)
+- [Compact dashboard](https://github.com/gauravkeshre/catalogexpert/wiki/Compact-dashboard)
+- [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/Capability-baseline)
+- [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/Current-implementation-audit)

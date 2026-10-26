@@ -8,7 +8,7 @@ Target anonymous catalog browsing, JSON import, and synthetic demo. Optional aut
 
 ## Library and queries
 
-Keep datasets locally, available without re-fetch. Isolate imported/account datasets by default. Show source, scope, capture time, freshness, provenance, and collection issues. Imported claims remain unverified. Search names, app IDs, title IDs, developers, versions, and observed properties. Provide typed, nested AND/OR filters; classification must expose evidence, and bot presence alone must not imply agent type. See [Query language](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-query-language).
+Keep datasets locally, available without re-fetch. Isolate imported/account datasets by default. Show source, scope, capture time, freshness, provenance, and collection issues. Imported claims remain unverified. Search names, app IDs, title IDs, developers, versions, and observed properties. Provide typed, nested AND/OR filters; classification must expose evidence, and bot presence alone must not imply agent type. See [Query language](https://github.com/gauravkeshre/catalogexpert/wiki/Query-language).
 
 Save query definitions rather than result snapshots. Support query editing and, in the target product, query import/export. Match all conditions within a single variant and preserve unknown source fields.
 
@@ -28,13 +28,13 @@ No app installation, entitlement mutation, tenant administration, shared cloud d
 
 ## Related
 
-- [Roadmap](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-roadmap)
-- [Query language](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-query-language)
-- [Data lifecycle](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-data-lifecycle)
-- [User stories](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-user-stories)
-- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance)
-- [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-03-query-editor)
-- [Prompt-to-query proposal](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-09-prompt-search)
-- [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-capabilities)
-- [Sources and entitlements](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-sources-and-entitlements)
-- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-open-questions)
+- [Roadmap](https://github.com/gauravkeshre/catalogexpert/wiki/Roadmap)
+- [Query language](https://github.com/gauravkeshre/catalogexpert/wiki/Query-language)
+- [Data lifecycle](https://github.com/gauravkeshre/catalogexpert/wiki/Data-lifecycle)
+- [User stories](https://github.com/gauravkeshre/catalogexpert/wiki/User-stories)
+- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage)
+- [Query editor](https://github.com/gauravkeshre/catalogexpert/wiki/Query-editor)
+- [Prompt-to-query proposal](https://github.com/gauravkeshre/catalogexpert/wiki/Prompt-to-query-proposal)
+- [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/Capability-baseline)
+- [Sources and entitlements](https://github.com/gauravkeshre/catalogexpert/wiki/Sources-and-entitlements)
+- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/Risks-and-open-questions)

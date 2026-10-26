@@ -17,4 +17,4 @@ The launcher checks Node/npm dependencies, port availability, build success, and
 
 ## Evidence
 
-The source note reports Bash syntax, build, lint, browser, and HTTP checks passed. See [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-status) and [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-capabilities).
+The source note reports Bash syntax, build, lint, browser, and HTTP checks passed. See [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/Current-implementation-audit) and [Capability baseline](https://github.com/gauravkeshre/catalogexpert/wiki/Capability-baseline).

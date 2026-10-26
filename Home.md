@@ -66,6 +66,6 @@
  - [Changelog](https://github.com/gauravkeshre/catalogexpert/blob/HEAD/CHANGELOG.md)
  - [Report an issue](https://github.com/gauravkeshre/catalogexpert/issues)
 
-## CATEX documentation
+## Documentation
 
-[Browse the CATEX knowledge base](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX) for product requirements, architecture decisions, design screenshots, development audits, deployment, and research. Use the sidebar to navigate by topic.
+[Browse the knowledge base](https://github.com/gauravkeshre/catalogexpert/wiki/Wiki) for product requirements, architecture decisions, design screenshots, development audits, deployment, and research. Use the sidebar to navigate by topic.

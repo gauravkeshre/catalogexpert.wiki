@@ -14,7 +14,7 @@ Bot-only excludes all other detected supported capabilities. SPFx matches `{team
 
 ## Gaps
 
-Evaluator is two-valued, not proposed True/False/Unknown. Negative text operators and `empty` can match missing/null fields. Saved queries persist in localStorage; no query import/export. Prompt tab is a tested TODO. See [Prompt-to-query proposal](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-09-prompt-search).
+Evaluator is two-valued, not proposed True/False/Unknown. Negative text operators and `empty` can match missing/null fields. Saved queries persist in localStorage; no query import/export. Prompt tab is a tested TODO. See [Prompt-to-query proposal](https://github.com/gauravkeshre/catalogexpert/wiki/Prompt-to-query-proposal).
 
 ## Evidence
 
@@ -22,6 +22,6 @@ Evaluator is two-valued, not proposed True/False/Unknown. Negative text operator
 
 ## Related
 
-- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-specification)
-- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance)
-- [Configurable query tiles](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-04-query-tiles)
+- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/Product-specification)
+- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage)
+- [Configurable query tiles](https://github.com/gauravkeshre/catalogexpert/wiki/Configurable-query-tiles)

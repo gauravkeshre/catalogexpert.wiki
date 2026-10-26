@@ -10,7 +10,7 @@ The latest brief still requires catalog configuration, public manifests, and acc
 
 ## Data labels
 
-Keep catalog configuration, public manifests, configured entitlement records, and future account-specific MT captures separate. Preserve audience, source, timestamp, and acquisition method. Current maps store one definition per app ID/audience; later sources can overwrite earlier definitions. See [Catalog loading and data boundaries](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-10-catalog-loading).
+Keep catalog configuration, public manifests, configured entitlement records, and future account-specific MT captures separate. Preserve audience, source, timestamp, and acquisition method. Current maps store one definition per app ID/audience; later sources can overwrite earlier definitions. See [Catalog loading and data boundaries](https://github.com/gauravkeshre/catalogexpert/wiki/Catalog-loading-and-data-boundaries).
 
 ## Evidence boundary
 
@@ -18,7 +18,7 @@ Feed results are historical observations, not guarantees about current feeds or 
 
 ## Related
 
-- [Architecture and invariants](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-decisions-architecture)
-- [Catalog loading and data boundaries](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-10-catalog-loading)
-- [Coverage and variants](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-coverage-and-variants)
-- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-open-questions)
+- [Architecture and invariants](https://github.com/gauravkeshre/catalogexpert/wiki/Architecture-and-invariants)
+- [Catalog loading and data boundaries](https://github.com/gauravkeshre/catalogexpert/wiki/Catalog-loading-and-data-boundaries)
+- [Coverage and variants](https://github.com/gauravkeshre/catalogexpert/wiki/Coverage-and-variants)
+- [Risks and open questions](https://github.com/gauravkeshre/catalogexpert/wiki/Risks-and-open-questions)

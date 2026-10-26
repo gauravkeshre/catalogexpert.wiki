@@ -92,5 +92,5 @@ Private inspiration and non-synthetic reference captures are not published.
 
 ## Related
 
-- [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-experience)
-- [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-status)
+- [Experience and visual direction](https://github.com/gauravkeshre/catalogexpert/wiki/Experience-and-visual-direction)
+- [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/Current-implementation-audit)

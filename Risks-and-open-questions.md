@@ -7,7 +7,7 @@
 - Is an MT collector still required? What supported authorization and endpoint-discovery flow applies?
 - Which definition fields are server-enriched, client-derived, or fallback data?
 - Which fields reliably classify SharePoint, agent, and template behavior?
-- Should bounded deterministic prompt-to-query conversion be approved? See [Prompt-to-query proposal](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-09-prompt-search).
+- Should bounded deterministic prompt-to-query conversion be approved? See [Prompt-to-query proposal](https://github.com/gauravkeshre/catalogexpert/wiki/Prompt-to-query-proposal).
 - Which same-audience definition variants must be retained, and what content identity distinguishes them?
 - Should datasets be multiple local libraries, and what import/export format preserves provenance?
 
@@ -21,8 +21,8 @@ MTJM's local token service and NJM's BFF remain proposals. Newer docs still desc
 
 ## Related
 
-- [Roadmap](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-roadmap)
-- [Architecture and invariants](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-decisions-architecture)
-- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-specification)
-- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance)
-- [Sources and entitlements](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-research-sources-and-entitlements)
+- [Roadmap](https://github.com/gauravkeshre/catalogexpert/wiki/Roadmap)
+- [Architecture and invariants](https://github.com/gauravkeshre/catalogexpert/wiki/Architecture-and-invariants)
+- [Product specification](https://github.com/gauravkeshre/catalogexpert/wiki/Product-specification)
+- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage)
+- [Sources and entitlements](https://github.com/gauravkeshre/catalogexpert/wiki/Sources-and-entitlements)

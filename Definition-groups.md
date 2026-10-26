@@ -16,6 +16,6 @@ Ring visibility can hide audience data; display settings do not rewrite raw defi
 
 ## Related
 
-- [App detail controls](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-07-app-detail-controls)
-- [Interface foundation](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-01-interface-overhaul)
-- [Design artifacts](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-design-artifacts)
+- [App detail controls](https://github.com/gauravkeshre/catalogexpert/wiki/App-detail-controls)
+- [Interface foundation](https://github.com/gauravkeshre/catalogexpert/wiki/Interface-foundation)
+- [Design artifacts](https://github.com/gauravkeshre/catalogexpert/wiki/Design-artifacts)

@@ -14,10 +14,10 @@ Startup reads local cache before requesting remote feeds. Manual Refresh bypasse
 
 ## Audit status
 
-The cache change is uncommitted in the audited `develop` checkout. `tests/dashboard.spec.js` covers v1 migration, size constraints, failures, reloads, and rollback. Full suite: 142 passed. See [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-status).
+The cache change is uncommitted in the audited `develop` checkout. `tests/dashboard.spec.js` covers v1 migration, size constraints, failures, reloads, and rollback. Full suite: 142 passed. See [Current implementation audit](https://github.com/gauravkeshre/catalogexpert/wiki/Current-implementation-audit).
 
 ## Related
 
-- [Catalog loading and data boundaries](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-10-catalog-loading)
-- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-product-acceptance)
-- [Code locations](https://github.com/gauravkeshre/catalogexpert/wiki/CATEX-development-code)
+- [Catalog loading and data boundaries](https://github.com/gauravkeshre/catalogexpert/wiki/Catalog-loading-and-data-boundaries)
+- [Acceptance coverage](https://github.com/gauravkeshre/catalogexpert/wiki/Acceptance-coverage)
+- [Code locations](https://github.com/gauravkeshre/catalogexpert/wiki/Code-locations)
