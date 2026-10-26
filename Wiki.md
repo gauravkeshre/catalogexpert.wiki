@@ -1,6 +1,6 @@
 # Catalogue Explorer
 
-> CATEX is the curated source of truth for product requirements, audited implementation, and research.
+> This wiki is the curated source of truth for product requirements, audited implementation, and research.
 
 ## Map of Content
 
